@@ -1,0 +1,30 @@
+  573  ./threads
+  574  ./threads > result_threads.txt 2>&1
+  575  cat result_threads.txt
+  576  nano threads_mutex.c
+  577  gcc -o threads_mutex threads_mutex.c -pthread
+  578  ./threads_mutex
+  579  ./threads_mutex > result_threads_mutex.txt 2>&1
+  580  cat result_threads_mutex.txt
+  581  cp threads.c /tmp/threads_no_join.c
+  582  nano /tmp/threads_no_join.c
+  583  gcc -o /tmp/threads_no_join /tmp/threads_no_join.c -pthread
+  584  /tmp/threads_no_join
+  585  grep -n -E 'thread_ids|pthread_create|pthread_join|int id' /tmp/threads_no_join.c
+  586  history | tail -n 30 > command_used_threads.txt
+  587  ls -l
+  588  cd ~/os-gic-e20230369/os-class-activities-e20230369/activity3/task3_java
+  589  pwd
+  590  nano ThreadDemo.java
+  591  javac ThreadDemo.java
+  592  java ThreadDemo > result_thread_demo.txt 2>&1
+  593  cat result_thread_demo.txt
+  594  nano RunnableDemo.java
+  595  javac RunnableDemo.java
+  596  java RunnableDemo > result_runnable_demo.txt 2>&1
+  597  cat result_runnable_demo.txt
+  598  nano PoolDemo.java
+  599  javac PoolDemo.java
+  600  java PoolDemo > result_pool_demo.txt 2>&1
+  601  cat result_pool_demo.txt
+  602  history | tail -n 30 > command_used_java.txt

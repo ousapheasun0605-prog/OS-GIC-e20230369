@@ -1,0 +1,40 @@
+===== ps -eLf =====
+ousaphea    2497    1149    2497  0    5 21:20 pts/2    00:00:00 ./threads_observe
+ousaphea    2497    1149    2500  0    5 21:20 pts/2    00:00:00 ./threads_observe
+ousaphea    2497    1149    2501  0    5 21:20 pts/2    00:00:00 ./threads_observe
+ousaphea    2497    1149    2502  0    5 21:20 pts/2    00:00:00 ./threads_observe
+ousaphea    2497    1149    2504  0    5 21:20 pts/2    00:00:00 ./threads_observe
+===== ps -T =====
+    PID    SPID TTY          TIME CMD
+   2497    2497 pts/2    00:00:00 threads_observe
+   2497    2500 pts/2    00:00:00 threads_observe
+   2497    2501 pts/2    00:00:00 threads_observe
+   2497    2502 pts/2    00:00:00 threads_observe
+   2497    2504 pts/2    00:00:00 threads_observe
+===== /proc task directories =====
+2497
+2500
+2501
+2502
+2504
+===== Thread count =====
+5
+===== Process status =====
+Name:	threads_observe
+State:	S (sleeping)
+Threads:	5
+===== LINUX THREAD DETAILS =====
+    PID     LWP NLWP PSR STAT COMMAND
+   3317    3317    5   0 Sl   threads_observe
+   3317    3322    5   0 Sl   threads_observe
+   3317    3323    5   0 Sl   threads_observe
+   3317    3324    5   1 Sl   threads_observe
+   3317    3325    5   1 Sl   threads_observe
+===== CHILDREN OF PID 2 =====
+    PID    PPID PSR COMMAND
+      3       2   1 init-watcher
+      8       2   1 init
+    328       2   1 SessionLeader
+    338       2   0 login
+   1145       2   1 SessionLeader
+   2617       2   0 SessionLeader

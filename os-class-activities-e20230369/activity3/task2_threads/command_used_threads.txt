@@ -1,0 +1,30 @@
+  557  gcc -o client client.c
+  558  ls -l
+  559  ./server
+  560  ./server > result_server.txt 2>&1 &
+  561  server_pid=$!
+  562  sleep 1
+  563  ./client > result_client.txt 2>&1
+  564  wait "$server_pid"
+  565  cat result_server.txt result_client.txt > result_socket.txt
+  566  cat result_socket.txt
+  567  history | tail -n 20 > command_used_socket.txt
+  568  ls -l
+  569  cd ~/os-gic-e20230369/os-class-activities-e20230369/activity3/task2_threads
+  570  pwd
+  571  nano threads.c
+  572  gcc -o threads threads.c -pthread
+  573  ./threads
+  574  ./threads > result_threads.txt 2>&1
+  575  cat result_threads.txt
+  576  nano threads_mutex.c
+  577  gcc -o threads_mutex threads_mutex.c -pthread
+  578  ./threads_mutex
+  579  ./threads_mutex > result_threads_mutex.txt 2>&1
+  580  cat result_threads_mutex.txt
+  581  cp threads.c /tmp/threads_no_join.c
+  582  nano /tmp/threads_no_join.c
+  583  gcc -o /tmp/threads_no_join /tmp/threads_no_join.c -pthread
+  584  /tmp/threads_no_join
+  585  grep -n -E 'thread_ids|pthread_create|pthread_join|int id' /tmp/threads_no_join.c
+  586  history | tail -n 30 > command_used_threads.txt

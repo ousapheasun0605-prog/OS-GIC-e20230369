@@ -1,0 +1,12 @@
+
+# Task 1: Socket Communication
+/task1_socket/client
+/task1_socket/server
+
+# Task 2: POSIX Threads
+/task2_threads/threads
+/task2_threads/threads_mutex
+/task2_threads/threads_observe
+
+# Task 3: Java compiled files
+*.class

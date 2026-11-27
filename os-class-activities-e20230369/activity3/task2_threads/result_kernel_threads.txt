@@ -1,0 +1,63 @@
+===== PID 2 =====
+    PID    PPID COMMAND
+      2       1 init-systemd(Ub
+===== CHILDREN OF PID 2 =====
+    PID    PPID PSR COMMAND
+      3       2   1 init-watcher
+      8       2   1 init
+    328       2   1 SessionLeader
+    338       2   0 login
+   1145       2   1 SessionLeader
+   2617       2   0 SessionLeader
+===== PROCESS TREE =====
+    PID    PPID NLWP COMMAND
+      1       0    1 systemd
+      2       1    2 init-systemd(Ub
+      3       2    1  \_ init-watcher
+      8       2    2  \_ init
+    328       2    1  \_ SessionLeader
+    334     328    1  |   \_ Relay(336)
+    336     334    1  |       \_ bash
+    338       2    1  \_ login
+    582     338    1  |   \_ bash
+   1145       2    1  \_ SessionLeader
+   1146    1145    1  |   \_ Relay(1149)
+   1149    1146    1  |       \_ bash
+   2617       2    1  \_ SessionLeader
+   2619    2617    1      \_ Relay(2624)
+   2624    2619    1          \_ bash
+   3039    2624    1              \_ ps
+   3040    2624    1              \_ head
+     63       1    1 systemd-journal
+     94       1    1 systemd-resolve
+    104       1    1 systemd-udevd
+    115       1    3 snapfuse
+    124       1    6 snapfuse
+    125       1    4 snapfuse
+    171       1    1 chronyd-starter
+    258     171    1  \_ chronyd
+    273     258    1      \_ chronyd
+    172       1    1 cron
+    173       1    1 dbus-daemon
+    187       1    1 networkd-dispat
+===== PSTREE =====
+systemd(1)-+-agetty(305)
+           |-chronyd-starter(171)---chronyd(258)---chronyd(273)
+           |-cron(172)
+           |-dbus-daemon(173)
+           |-init-systemd(Ub(2)-+-SessionLeader(328)---Relay(336)(334)---bash(336)
+           |                    |-SessionLeader(1145)---Relay(1149)(1146)---bash(1149)
+           |                    |-SessionLeader(2617)---Relay(2624)(2619)---bash(2624)-+-head(3042)
+           |                    |                                                      `-pstree(3041)
+           |                    |-init(8)---{init}(9)
+           |                    |-init-watcher(3)
+           |                    |-login(338)---bash(582)
+           |                    `-{init-systemd(Ub}(10)
+           |-networkd-dispat(187)
+           |-polkitd(846)-+-{polkitd}(847)
+           |              |-{polkitd}(848)
+           |              `-{polkitd}(849)
+           |-rsyslogd(235)-+-{rsyslogd}(287)
+           |               |-{rsyslogd}(288)
+           |               `-{rsyslogd}(290)
+           |-snapd(191)-+-{snapd}(401)

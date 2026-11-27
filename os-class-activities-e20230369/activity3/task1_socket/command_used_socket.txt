@@ -1,0 +1,20 @@
+  548  sudo apt update
+  549  sudo apt install htop -y
+  550  htop --version
+  551  cd ~/os-gic-e20230369/os-class-activities-e20230369/activity3/task1_socket
+  552  pwd
+  553  nano server.c
+  554  nano client.c
+  555  ls -l
+  556  gcc -o server server.c
+  557  gcc -o client client.c
+  558  ls -l
+  559  ./server
+  560  ./server > result_server.txt 2>&1 &
+  561  server_pid=$!
+  562  sleep 1
+  563  ./client > result_client.txt 2>&1
+  564  wait "$server_pid"
+  565  cat result_server.txt result_client.txt > result_socket.txt
+  566  cat result_socket.txt
+  567  history | tail -n 20 > command_used_socket.txt
