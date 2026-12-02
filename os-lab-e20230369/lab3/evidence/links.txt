@@ -1,0 +1,26 @@
+
+=== BEFORE RENAME ===
+19665908 -rw-rw-r-- 2 gic-sun-ousaphea gic-sun-ousaphea 12 Dec  2 14:34 stone-hard.txt
+19666044 lrwxrwxrwx 1 gic-sun-ousaphea gic-sun-ousaphea  9 Dec  2 15:18 stone-soft.txt -> stone.txt
+19665908 -rw-rw-r-- 2 gic-sun-ousaphea gic-sun-ousaphea 12 Dec  2 14:34 stone.txt
+hard: version 876
+soft: version 876
+stored target: stone.txt
+
+=== AFTER RENAME, BEFORE REPAIR ===
+19665908 -rw-rw-r-- 2 gic-sun-ousaphea gic-sun-ousaphea 12 Dec  2 14:34 stone-hard.txt
+19665908 -rw-rw-r-- 2 gic-sun-ousaphea gic-sun-ousaphea 12 Dec  2 14:34 stone-old.txt
+19666044 lrwxrwxrwx 1 gic-sun-ousaphea gic-sun-ousaphea  9 Dec  2 15:18 stone-soft.txt -> stone.txt
+hard: version 876
+stored target: stone.txt
+soft: cat: stone-soft.txt: No such file or directory
+
+=== AFTER REPAIR ===
+19665908 -rw-rw-r-- 2 gic-sun-ousaphea gic-sun-ousaphea 12 Dec  2 14:34 stone-hard.txt
+19665908 -rw-rw-r-- 2 gic-sun-ousaphea gic-sun-ousaphea 12 Dec  2 14:34 stone-old.txt
+19666148 lrwxrwxrwx 1 gic-sun-ousaphea gic-sun-ousaphea 13 Dec  2 15:35 stone-soft.txt -> stone-old.txt
+stored target: stone-old.txt
+hard: version 876
+soft: version 876
+
+Decision: I used a relative target so the symbolic link can still find the original report if the whole folder is moved. An absolute path would break if the folder were moved to another location.

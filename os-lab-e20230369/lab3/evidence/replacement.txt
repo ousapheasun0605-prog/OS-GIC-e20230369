@@ -1,0 +1,9 @@
+
+=== NEW FILE USING THE OLD NAME ===
+19665908 -rw-rw-r-- 2 gic-sun-ousaphea gic-sun-ousaphea 12 Dec  2 14:34 stone-hard.txt
+19665908 -rw-rw-r-- 2 gic-sun-ousaphea gic-sun-ousaphea 12 Dec  2 14:34 stone-old.txt
+19666044 lrwxrwxrwx 1 gic-sun-ousaphea gic-sun-ousaphea  9 Dec  2 15:18 stone-soft.txt -> stone.txt
+19666080 -rw-rw-r-- 1 gic-sun-ousaphea gic-sun-ousaphea 12 Dec  2 15:23 stone.txt
+stone.txt: version 897
+hard: version 876
+soft: version 897
