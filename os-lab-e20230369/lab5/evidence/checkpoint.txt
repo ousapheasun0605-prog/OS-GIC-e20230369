@@ -1,0 +1,4 @@
+worker 9 finished
+worker 3 finished
+A result=15 B result=9
+main finishing

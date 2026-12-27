@@ -1,0 +1,5 @@
+worker 3 finished
+worker 9 finished
+A result=0 B result=9
+main finishing
+exit=0
